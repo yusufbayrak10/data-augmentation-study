@@ -1,0 +1,110 @@
+@page {
+  size: A4;
+  margin: 2.1cm 2.0cm 2.2cm 2.0cm;
+}
+
+body {
+  font-family: "Georgia", "Cambria", serif;
+  font-size: 10.6pt;
+  line-height: 1.45;
+  color: #1a1a1a;
+  max-width: 100%;
+}
+
+h1 {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 19pt;
+  line-height: 1.2;
+  margin: 0 0 0.2em 0;
+}
+
+h2 {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 13pt;
+  margin: 1.6em 0 0.5em 0;
+  border-bottom: 1.5px solid #333;
+  padding-bottom: 3px;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 11pt;
+  margin: 1.2em 0 0.4em 0;
+  page-break-after: avoid;
+}
+
+p { margin: 0.55em 0; text-align: justify; }
+
+code {
+  font-family: "Consolas", monospace;
+  font-size: 8.8pt;
+  background: #f2f2f2;
+  padding: 0 3px;
+}
+
+pre {
+  background: #f7f7f7;
+  border-left: 3px solid #888;
+  padding: 8px 10px;
+  font-size: 8.4pt;
+  overflow-x: auto;
+  page-break-inside: avoid;
+}
+
+pre code { background: none; }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 8.6pt;
+  margin: 0.8em 0;
+  page-break-inside: avoid;
+}
+
+th {
+  border-top: 1.6px solid #222;
+  border-bottom: 1px solid #222;
+  padding: 4px 6px;
+  text-align: left;
+  background: #fafafa;
+}
+
+td {
+  border-bottom: 0.5px solid #ccc;
+  padding: 3px 6px;
+}
+
+tr:last-child td { border-bottom: 1.6px solid #222; }
+
+img {
+  max-width: 100%;
+  display: block;
+  margin: 0.7em auto;
+  page-break-inside: avoid;
+}
+
+blockquote {
+  border-left: 3px solid #bbb;
+  margin: 0.8em 0;
+  padding: 0.3em 0.9em;
+  color: #444;
+  background: #fafafa;
+}
+
+figure { margin: 1em 0; }
+figcaption { font-size: 8.6pt; color: #444; text-align: center; }
+
+ul, ol { margin: 0.4em 0 0.6em 1.2em; }
+li { margin: 0.18em 0; }
+
+hr { border: none; border-top: 0.6px solid #ddd; margin: 1.6em 0; }
+
+.authors { font-size: 10pt; margin-bottom: 0.2em; }
+.meta { font-size: 9pt; color: #555; margin-bottom: 1.6em; }
+
+.pagebreak { page-break-before: always; }
+
+/* keep figures with their captions */
+p:has(img) { page-break-inside: avoid; }
